@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">STK 静默拦截</string>
+    <string name="module_description">静默处理 STK 主动提示及可选 Class 0 短信。需要 API 102。</string>
+    <string name="waiting">等待 LSPosed 服务。请启用模块并重新打开应用。</string>
+    <string name="too_old">框架 API 低于 102</string>
+    <string name="connected">LSPosed 配置服务已连接 · API %1$d</string>
+    <string name="read_failed">配置服务读取失败（%1$s）</string>
+    <string name="save_failed">保存失败（%1$s）</string>
+    <string name="saved">设置已保存。建议重启手机后验证。</string>
+    <string name="retry">保存失败，请重试。</string>
+    <string name="save">保存设置</string>
+</resources>
